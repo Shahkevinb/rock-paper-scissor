@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Game Play </title>
+    <link rel="stylesheet" href="./index.css">
+    <script src="./index.js" defer></script>
+</head>
+
+<body>
+
+    <div class="end-text" style="display: none;">
+        Thanks for playing! See you next time.
+        <button class="play-again btn green pointer"> Play Again !! </button>
+    </div>
+
+    <div class="box">
+        <h1 class="title"> Welcome to the Game! </h1>
+        <div class="header">
+            <p>Click on any image to play!</p>
+            <h2 class="result"></h2>
+        </div>  
+        <div class="images">
+            <div class="img-1 cart">
+                <img src="./Paper.png" alt="Rock" style="width: 100px; height: 150px;" class="pointer">
+            </div>
+            <div class="img-2 cart">
+                <img src="./Rock.png" alt="Paper" style="width: 100px; height: 150px;" class="pointer">
+            </div>
+            <div class="img-3 cart">
+                <img src="./Scissors.png" alt="Scissors" style="width: 100px; height: 150px;" class="pointer">
+            </div>
+        </div>
+        <div class="buttons-containers">
+            <button class="btn green pointer"> Yes </button>
+            <button class="btn red pointer"> No </button>
+        </div>
+    </div>
+</body>
+
+</html>
